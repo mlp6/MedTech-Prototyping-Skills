@@ -5,6 +5,7 @@
 - [ ] Update schedule & syllabus (due 2027-01-05)
 - [ ] Change late submission policy (tie to attendance) (due 2027-01-05)
 - [ ] Update AI policy in syllabus (due 2027-01-05)
+- [ ] Add a statement about disability accommodation to syllabus (due 2027-01-05)
 - [ ] Publish Canvas (due 2027-01-05)
   - [ ] Add TAs and lab staff
   - [ ] Link syllabus
@@ -23,3 +24,4 @@
   - [ ] Fix language for battery testing and low power mode (75% threshold) 
   - [ ] Improve temperature sensor alert testing
   - [ ] Fix ECG guidance on -500:500 mV -> add DC offset
+- [ ] create graphic of memory scope and pointers

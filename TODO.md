@@ -16,7 +16,7 @@
 
 ## S27
 
-- [ ] Look into implementing `llms.txt` (https://llmstxt.org/) to help AI agents digest the course content
+- [x] Look into implementing `llms.txt` (https://llmstxt.org/) to help AI agents digest the course content
 - [ ] Add more state machine implementation with graphics
 - [ ] Update lightbox testing notebook to be specific to what needs to be done (including procedure)
 - [ ] Recruit TAs (due 2027-01-05)

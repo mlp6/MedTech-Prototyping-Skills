@@ -1,5 +1,6 @@
 project:
   type: website
+  post-render: scripts/llms-txt.ts
 
 execute:
   freeze: auto
@@ -8,6 +9,7 @@ website:
   title: "MedTech Prototyping Skills"
   description: "Duke BME 254L - Spring 2026"
   site-url: "https://mlp6.github.io/MedTech-Prototyping-Skills/"
+  llms-txt: true
  
   repo-url: "https://github.com/mlp6/MedTech-Prototyping-Skills/"
   repo-actions: [issue]

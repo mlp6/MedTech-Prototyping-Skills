@@ -50,9 +50,13 @@ conda activate medtech-prototyping-skills
 
 Sidebar navigation is controlled entirely via `_quarto.yml`. Content is organized into sections: Course Information, Learning Modules, Labs, and Resources.
 
+### AI Agent Access (llms.txt)
+
+`llms-txt: true` in `_quarto.yml` (requires Quarto >= 1.9) writes a markdown copy of each page (`*.llms.md`) to `_site/`. The post-render script `scripts/llms-txt.ts` then renames those copies to match their HTML pages and writes `_site/llms.txt`, grouped by the sidebar. Pages not linked in the sidebar are not listed. To override a page's auto-generated description, set `description` in its front matter.
+
 ## Deployment
 
-The site auto-deploys to GitHub Pages via GitHub Actions on push to main. The workflow uses Quarto 1.7.31 with TinyTeX for PDF generation.
+The site auto-deploys to GitHub Pages via GitHub Actions on push to main. The workflow uses Quarto 1.9.35 with TinyTeX for PDF generation.
 
 ## Content Conventions
 

@@ -12,4 +12,4 @@ format:
 
     - Under the `Printers` tab, choose `Add Workgroup Printers`
 
-    - `B209` access code: `TheDungeon209`
+    - `B209` access code: See Canvas

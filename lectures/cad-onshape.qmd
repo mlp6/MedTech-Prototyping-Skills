@@ -42,7 +42,7 @@ but you cannot share projects between the two instances, so please make sure
 that you are using the Duke version for coursework!!
 :::
 
-![](./rd2.png)
+![](images/rd2.png)
 
 ### General Workflow
 

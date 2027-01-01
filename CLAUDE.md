@@ -56,7 +56,7 @@ Sidebar navigation is controlled entirely via `_quarto.yml`. Content is organize
 
 ## Deployment
 
-The site auto-deploys to GitHub Pages via GitHub Actions on push to main. The workflow uses Quarto 1.9.35 with TinyTeX for PDF generation.
+The site auto-deploys to GitHub Pages via GitHub Actions on push to main. The workflow uses Quarto 1.11.10 with TinyTeX for PDF generation.
 
 ## Content Conventions
 

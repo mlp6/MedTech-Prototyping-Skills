@@ -1,5 +1,7 @@
 project:
   type: website
+  render:
+    - "*.qmd"
   post-render: scripts/llms-txt.ts
 
 execute:
@@ -7,7 +9,7 @@ execute:
 
 website:
   title: "MedTech Prototyping Skills"
-  description: "Duke BME 254L - Spring 2026"
+  description: "Duke BME 254L - Spring 2027"
   site-url: "https://mlp6.github.io/MedTech-Prototyping-Skills/"
   llms-txt: true
  
@@ -76,12 +78,12 @@ website:
           text: "3D Printing"
         - href: resources/git.qmd 
           text: "Git: Getting Started"
-        - href: "kicad/"
+        - href: https://github.com/mlp6/MedTech-Prototyping-Skills/tree/main/kicad
           text: "Example KiCad Projects"
 
     page-footer:
       right: 'This page is built with [Quarto](https://quarto.org/).'
-      left: "&copy; Copyright 2026, Mark Palmeri"
+      left: "&copy; Copyright 2027, Mark Palmeri"
 
 format:
   html:

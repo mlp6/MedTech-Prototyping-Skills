@@ -16,7 +16,7 @@ You do not need to request an extension.  When an assignment is submitted late,
 the shortest remaining extension that covers the delay will be applied
 automatically.  Extensions cannot be combined on a single assignment.
 
-Some select assignments cannot be submitted late.
+Some select assignments cannot be submitted late, as noted in the assignment.
 
 If you will miss an extended period of time due to illness, a family emergency,
 or a similar event, you must discuss accommodations with Dr. Palmeri **before
